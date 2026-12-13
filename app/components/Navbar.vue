@@ -3,31 +3,31 @@
     <div class="nav-container">
 
       <!-- Logo -->
-      <a href="/" class="logo">
+      <NuxtLink to="/" class="logo">
         Discover Pangasinan
-      </a>
+      </NuxtLink>
 
       <!-- Navigation -->
       <nav aria-label="Main navigation">
-        <a href="/">
+        <NuxtLink to="/">
           Home
-        </a>
+        </NuxtLink>
 
-        <a href="/#destinations">
+        <NuxtLink to="/#destinations">
           Destinations
-        </a>
+        </NuxtLink>
 
-        <a href="/#culture">
+        <NuxtLink to="/#culture">
           Culture
-        </a>
+        </NuxtLink>
 
-        <a href="/#about">
+        <NuxtLink to="/#about">
           About
-        </a>
+        </NuxtLink>
 
-        <a href="/contact">
+        <NuxtLink to="/contact">
           Contact
-        </a>
+        </NuxtLink>
       </nav>
 
     </div>

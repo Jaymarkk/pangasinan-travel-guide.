@@ -10,27 +10,29 @@ useHead({
   ]
 })
 
+const config = useRuntimeConfig()
+
 const destinations = [
   {
     name: 'Hundred Islands',
     location: 'Alaminos City',
     description:
       'Explore the famous Hundred Islands, a spectacular collection of islands surrounded by clear waters.',
-    image: '/images/hundred-islands.png'
+    image: `${config.app.baseURL}images/hundred-islands.png`
   },
   {
     name: 'Cape Bolinao Lighthouse',
     location: 'Bolinao',
     description:
       'Visit one of Pangasinan’s iconic landmarks and enjoy beautiful coastal views.',
-    image: '/images/bolinao-lighthouse.png'
+    image: `${config.app.baseURL}images/bolinao-lighthouse.png`
   },
   {
     name: 'Balungao Hot Spring',
     location: 'Balungao',
     description:
       'Relax and experience the natural warm waters of Balungao surrounded by scenic landscapes.',
-    image: '/images/balungao-hot-spring.png'
+    image: `${config.app.baseURL}images/balungao-hot-spring.png`
   }
 
 
