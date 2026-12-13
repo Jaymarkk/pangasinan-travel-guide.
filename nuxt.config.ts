@@ -1,8 +1,12 @@
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
-  devtools: { enabled: true },
+
+  devtools: {
+    enabled: true
+  },
 
   app: {
-    baseURL: '/discover-pangasinan-Layno-Joseph-Nuxt.js3/'
+    baseURL: '/discover-pangasinan/'
   }
 })
