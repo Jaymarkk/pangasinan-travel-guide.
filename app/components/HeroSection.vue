@@ -1,3 +1,4 @@
+
 <template>
   <section class="hero">
 
@@ -28,22 +29,17 @@
 <style scoped>
 .hero {
   position: relative;
-
   min-height: 600px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   overflow: hidden;
-
   background: #f1fff6;
 }
 
 /* Background Image */
 .hero-background {
   position: absolute;
-
   inset: 0;
 
   background-image:
@@ -51,12 +47,11 @@
       rgba(255, 255, 255, 0.25),
       rgba(255, 255, 255, 0.25)
     ),
-    url("/images/balungao-hot-spring.png");
+    url("./images/balungao-hot-spring.png");
 
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-
   z-index: 0;
 }
 
@@ -73,15 +68,13 @@
   border-radius: 25px;
   border: 1px solid rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(5px);
-  box-shadow:
-    0 10px 30px rgba(0, 0, 0, 0.12);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
 }
 
 .eyebrow {
   margin: 0 0 12px;
-
   color: #087f5b;
-
   font-size: 0.85rem;
   font-weight: 800;
   letter-spacing: 0.15em;
@@ -104,7 +97,6 @@ h1 {
 
 .hero-button {
   display: inline-block;
-
   padding: 14px 26px;
   border-radius: 10px;
   background: #087f5b;
@@ -122,6 +114,7 @@ h1 {
   .hero {
     min-height: 500px;
   }
+
   .hero-content {
     padding: 35px 20px;
   }
@@ -129,9 +122,9 @@ h1 {
   h1 {
     font-size: 2.6rem;
   }
+
   .hero-description {
     font-size: 1rem;
   }
-
 }
 </style>
