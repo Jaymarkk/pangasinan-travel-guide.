@@ -1,8 +1,26 @@
 
+<script setup>
+const config = useRuntimeConfig()
+const baseURL = config.app.baseURL
+
+const heroImage = `${baseURL}images/balungao-hot-spring.png`
+</script>
+
 <template>
   <section class="hero">
 
-    <div class="hero-background"></div>
+    <div
+      class="hero-background"
+      :style="{
+        backgroundImage: `
+          linear-gradient(
+            rgba(255, 255, 255, 0.25),
+            rgba(255, 255, 255, 0.25)
+          ),
+          url('${heroImage}')
+        `
+      }"
+    ></div>
 
     <div class="hero-content">
       <p class="eyebrow">
@@ -41,14 +59,6 @@
 .hero-background {
   position: absolute;
   inset: 0;
-
-  background-image:
-    linear-gradient(
-      rgba(255, 255, 255, 0.25),
-      rgba(255, 255, 255, 0.25)
-    ),
-    url("./images/balungao-hot-spring.png");
-
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -59,16 +69,13 @@
 .hero-content {
   position: relative;
   z-index: 1;
-
   width: min(900px, calc(100% - 32px));
   padding: 50px 30px;
   text-align: center;
   background: rgba(255, 255, 255, 0.55);
-
   border-radius: 25px;
   border: 1px solid rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(5px);
-
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
 }
 
